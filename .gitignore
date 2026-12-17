@@ -1,2 +1,14 @@
-backend/api/target/
-.env/
+# Rust
+target/
+Cargo.lock
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
