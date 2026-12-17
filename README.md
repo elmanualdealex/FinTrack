@@ -1,2 +1,3 @@
 # FinTrack
-A personal finance management platform built with Rust, Python, Next.js, and PostgreSQL. Track expenses, manage accounts, import bank CSV files, visualize financial data, and forecast future spending using machine learning.
+
+Personal finance management platform for tracking expenses, analyzing spending habits, and forecasting future financial behavior.
